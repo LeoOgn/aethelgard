@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://player123"]
+
+[ext_resource type="Script" path="res://player/player.gd" id="1_player"]
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_player")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, 0)
